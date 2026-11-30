@@ -1,47 +1,146 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical">
+    android:layout_height="match_parent">
 
-    <TextView
-        android:id="@+id/textZmieniany"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="SeekBar"
-        android:textSize="24sp"
-        android:padding="6dp"
-        android:background="@color/material_dynamic_primary70"/>
-    <SeekBar
-        android:id="@+id/seekAlpha"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:max="100"
-        android:progress="100"/>
+        android:orientation="vertical"
+        android:padding="16dp">
 
-    <TextView
-        android:id="@+id/tvInfo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Przezroczystość panelu: 100%"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Przezroczysty napis"
+            android:textStyle="bold"/>
 
-    <View
-        android:layout_width="20dp"
-        android:layout_height="20dp"
-        android:id="@+id/kwadrat"
-        android:background="@android:color/darker_gray"/>
+        <TextView
+            android:id="@+id/textZmieniany"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SeekBar"
+            android:textSize="48sp"
+            android:padding="6dp"
+            android:background="@color/material_dynamic_primary70"/>
 
-    <Button
-        android:id="@+id/buttonMinus"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Odejmij"/>
+        <SeekBar
+            android:id="@+id/seekAlpha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="100"/>
 
-    <Button
-        android:id="@+id/buttonPlus"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Dodaj"/>
+        <TextView
+            android:id="@+id/tvInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Przezroczystość tekstu: 100%"/>
 
-</LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="2. Przyciski +10% / -10%"
+            android:textStyle="bold"/>
+
+        <View
+            android:id="@+id/kwadrat"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/darker_gray"/>
+
+        <TextView
+            android:id="@+id/tvSquareInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Przezroczystość kwadratu: 100%"/>
+
+        <Button
+            android:id="@+id/buttonMinus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Odejmij"/>
+
+        <Button
+            android:id="@+id/buttonPlus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dodaj"/>
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="3. Porównanie trzech sposobów"
+            android:textStyle="bold"/>
+
+        <LinearLayout
+            android:id="@+id/panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="#3F51B5">
+
+            <TextView
+                android:id="@+id/panelText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Panel"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"/>
+
+            <Button
+                android:id="@+id/panelButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Przycisk"/>
+        </LinearLayout>
+
+        <RadioGroup
+            android:id="@+id/radioGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radioBg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="tylko tło"/>
+
+            <RadioButton
+                android:id="@+id/radioText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="tylko tekst"/>
+
+            <RadioButton
+                android:id="@+id/radioPanel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="cały panel"/>
+        </RadioGroup>
+
+        <SeekBar
+            android:id="@+id/seekPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="100"/>
+
+        <TextView
+            android:id="@+id/tvPanelInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Przezroczystość: 100%"/>
+
+    </LinearLayout>
+</ScrollView>
