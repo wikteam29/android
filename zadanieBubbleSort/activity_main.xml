@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Sortowanie liczb"
+        android:textSize="28sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Podaj 10 liczb całkowitych"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/editLiczby"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Np. 5, 12, 3, 8, 20, 1, 15, 7, 10, 4"
+        android:inputType="text"/>
+
+    <Button
+        android:id="@+id/btnSortuj"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Sortuj"/>
+
+    <Button
+        android:id="@+id/btnWyczysc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wyczyść"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Wynik sortowania:"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtWynik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"/>
+
+    <TextView
+        android:id="@+id/txtBlad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="#FF0000"
+        android:textSize="16sp"/>
+
+</LinearLayout>
